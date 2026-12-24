@@ -8,6 +8,11 @@ A working reference to how a vessel and its cargo actually move through Washingt
 
 **Live site:** [clarkngo.github.io/maritime-operations](https://clarkngo.github.io/maritime-operations/)
 
+
+## Animated prototype
+
+[Voxel port twin](https://clarkngo.github.io/animation-styles/voxel-port/): three cranes unload a ship in a voxel container terminal. Break a crane and watch the digital twin's forecast slip.
+
 ## What this is
 
 Maritime Operations is a **single-page reference**, not a course. It scopes the abstract maritime concepts from MOF-101/MOT-101 down to one concrete region — Puget Sound — across five sections:
